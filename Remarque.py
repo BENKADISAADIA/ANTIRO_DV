@@ -1,4 +1,6 @@
 def remarque(note: int) -> str:
+    if note == 17:
+        return "ممتاز"
     if note== 16:
         return "ممتاز"
     if note == 14 or note == 15:
