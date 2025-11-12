@@ -1,2 +1,4 @@
 def remarque(note: int) -> str:
-    return "غير ناجح"
+    if note ==9:
+      return "غير ناجح"
+    return "مقبول"
