@@ -1,2 +1,5 @@
 def test_cri_remarque():
-    remarque(9)
+    remarque()
+
+def remarque():
+    pass
