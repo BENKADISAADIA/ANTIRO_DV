@@ -16,3 +16,5 @@ def test_note_10():
 def test_rate_note_12_OR_13(note):
     assert remarque(note) == "جيد"
 
+def test_note_14():
+    assert  remarque(14)=="جيد جيدا"
