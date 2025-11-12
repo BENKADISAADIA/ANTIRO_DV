@@ -1,2 +1,2 @@
 def remarque(note: int) -> str:
-    pass
+    return "غير ناجح"
