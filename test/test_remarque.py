@@ -1,15 +1,17 @@
+from pickletools import pyset
+
+import pytest
+
 from Remarque import remarque
 
+@pytest.mark.parametrize("note", [7, 8, 9])
+def test_rate_note_moins_10(note):
+    assert remarque(note) == "غير ناجح"
 
 
-def  test_note_9():
-   assert remarque(9)=="غير ناجح"
 
 def test_note_10():
     assert  remarque(10)=="مقبول"
 
-def test_note_8():
-    assert  remarque(8)=="غير ناجح"
 
-def test_note_7():
-    assert  remarque(7)=="غير ناجح"
+
