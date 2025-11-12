@@ -7,3 +7,6 @@ def  test_note_9():
 
 def test_note_10():
     assert  remarque(10)=="مقبول"
+
+def test_note_8():
+    assert  remarque(8)=="غير ناجح"
