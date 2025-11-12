@@ -28,3 +28,6 @@ def test_note_16():
 
 def test_note_17():
     assert  remarque(17)=="ممتاز"
+
+def test_note_18():
+    assert  remarque(18)=="ممتاز"
