@@ -15,9 +15,6 @@ def test_note_10():
 @pytest.mark.parametrize("note", [12, 13])
 def test_rate_note_12_OR_13(note):
     assert remarque(note) == "جيد"
-
-def test_note_14():
-    assert  remarque(14)=="جيد جيدا"
-
-def test_note_15():
-    assert  remarque(15)=="جيد جيدا"
+@pytest.mark.parametrize("note", [14, 15])
+def test_rate_note_14_OR_15(note):
+    assert remarque(note) =="جيد جيدا"
