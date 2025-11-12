@@ -10,8 +10,9 @@ def test_rate_note_moins_10(note):
 
 
 
-def test_note_10():
-    assert  remarque(10)=="مقبول"
+@pytest.mark.parametrize("note", [10, 11])
+def test_rate_note_11_OR_10(note):
+    assert remarque(note) == "مقبول"
 
 
 @pytest.mark.parametrize("note", [12, 13])
