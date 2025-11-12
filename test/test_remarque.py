@@ -16,5 +16,6 @@ def test_note_10():
 def test_note_12():
     assert  remarque(12)=="جيد"
 
-
+def test_note_13():
+    assert  remarque(13)=="جيد"
 
