@@ -1,2 +1,2 @@
-def remarque():
+def remarque(note: int) -> str:
     pass
