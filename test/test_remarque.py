@@ -13,5 +13,8 @@ def test_rate_note_moins_10(note):
 def test_note_10():
     assert  remarque(10)=="مقبول"
 
+def test_note_12():
+    assert  remarque(12)=="جيد"
+
 
 
